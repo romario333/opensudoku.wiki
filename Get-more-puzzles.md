@@ -1,0 +1,1 @@
+To get more puzzles go here: http://opensudoku.p43.eu/
